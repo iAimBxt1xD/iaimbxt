@@ -142,7 +142,7 @@ window.SITE={
    "VexorMC",
    "Developer",
    "vexormc.png",
-   "resign"
+   "actual"
   ],
   [
    "MineDown",
