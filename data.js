@@ -196,7 +196,7 @@ window.SITE={
    "SneakMC",
    "Jr - Mod",
    "sneakmc.png",
-   "actual"
+   "resign"
   ],
   [
    "OrionMC",
